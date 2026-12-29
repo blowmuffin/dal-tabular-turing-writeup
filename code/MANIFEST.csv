@@ -1,0 +1,145 @@
+kind,path,bytes,sha256,made_by,needed_for,published_at
+in this folder,LICENSE_NOTES.md,5245,b1211d7f5cf96de526e1a7d07537957751673d9be5d8bb58e4cc939bccb4451d,,,with this folder
+in this folder,LICENSE_PROPOSAL.txt,3728,82867574c82e33f1c4eefb5efd6313310a968419d8d1265fe316f1125c84cbe3,,,with this folder
+in this folder,README.md,26828,5728d308938dcf1958e88d370728144b86e693660f7eea2733785c730261c697,,,with this folder
+in this folder,WRITEUP.md,30395,98b8d02ac4722dc8327d3111a063477aa9d0bd6d18e2016066e27083c0c5bbd7,,,with this folder
+in this folder,check/cmp_final.py,1706,b64a5de851e7f47b6fc3528e627cd26a199f0c799ec702c5fcd15aae9e8fd5cc,,,with this folder
+in this folder,check/verify_manifest.py,1281,788ccb59f38b647adf70ba9c38adfcaee36b5ee2eb4561a81dbe9f7659664601,,,with this folder
+in this folder,extra_c16/README.md,2896,bb4fbc926a8c7ce208da24a2a2b0cd817cdb1ad08515917e48403b60af2ab0f4,,,with this folder
+in this folder,extra_c16/add_contrast.py,2490,e881dbb268e176a63cdade14133fc8a18eff9b76d10ee927b27e58280baa077f,,,with this folder
+in this folder,extra_c16/contrast.py,10627,ad739e607382d3d0e37d8c7bbe0d180b9e0a87a4bc75e477e09ac7e782f48e53,,,with this folder
+in this folder,extra_c16/gen2_ll.py,9372,c0c8ddb883e4a3b1ec9fc53c32c91c8a4a77f2c250ea25911e3f7fae8901a6fd,,,with this folder
+in this folder,extra_c17/README.md,3910,fe4a9dd1bb22f27afde702890b269f8f963ee184574c7c37a2a443b5880a4f84,,,with this folder
+in this folder,extra_c17/add_contrast.py,2500,486af684a0e50fd433d8df27a7bb2bac3b85575007404b55bdcc97281f81b6c3,,,with this folder
+in this folder,extra_c17/contrast.py,10627,da3c205de50c6f31ba60f152dda34b9cacd370b171cd964f85de06e24ac8ced6,,,with this folder
+in this folder,extra_c17/gen2_ll.py,9372,c0c8ddb883e4a3b1ec9fc53c32c91c8a4a77f2c250ea25911e3f7fae8901a6fd,,,with this folder
+in this folder,extra_c17/join_pool.py,1113,7ea7171da9eaadbd26e435a86f29388e184183917042b89bcd2a653532a8640b,,,with this folder
+in this folder,extra_c17/pool.py,3044,9c3f60162ab2ec82c128c9a71a92488008e4e8864853982df2b36c0d12bcccef,,,with this folder
+in this folder,extra_c19/README.md,4593,7a09c6b957cb2378db0424c59a19397d469c353cbe526972d0f9a71acd5e1d2c,,,with this folder
+in this folder,extra_c19/add_detection.py,3814,ce3bf166d75b191eadf0cae905e6335e1e34cc67b000ecc95fdb8351c36ce353,,,with this folder
+in this folder,extra_c19/add_naming.py,2501,d9151b3f76895effba4808309438206853caa103c79b35b68d786a717c93ddb0,,,with this folder
+in this folder,extra_c19/contrast.py,10627,671c9fd2642be4b604fe890b953b19998ff296d1bbb71a58d81990bdc1e03f0e,,,with this folder
+in this folder,extra_c19/d14_family.py,3236,07f5b6bb4a39a247ea0dc0ce554d2517fa2f95cb23b2fcc09a7403c2c4758ab5,,,with this folder
+in this folder,extra_c19/detection.py,3767,2e60ab0cd588b328e82e296f56233328d8315ccb6514a08647c7ae35545ddbff,,,with this folder
+in this folder,extra_c19/famlib.py,3291,96e8a64c364bfc5b096cabb23ad7890768ace5662d855d98462c27d2975a11a9,,,with this folder
+in this folder,extra_c19/gen2_ll.py,9372,c0c8ddb883e4a3b1ec9fc53c32c91c8a4a77f2c250ea25911e3f7fae8901a6fd,,,with this folder
+in this folder,extra_c19/join_naming.py,1114,5e3b92b4c94311bcd7ff0a02550d5234acd1456ae37423d701b500e725bb126e,,,with this folder
+in this folder,extra_c19/naming.py,7595,2bb74583eee80ee61c42ab552df021b2479aab1870c674a3548712bf6aa40a78,,,with this folder
+in this folder,finders/FINDERS.md,5623,08607b63bbfcd74795495cc73b209955fda96d2c471a27cf80a4578dcba90c0e,,,with this folder
+in this folder,finders/au01_feat.py,8234,6d81c22df0ffe2aff0fa5b3fd2ff109a8488bfd4c88af48d57ddf2b0ee7e981e,,,with this folder
+in this folder,finders/au02_fit.py,3926,72aade466f84a344fab0fa51166e1fc81a6582295ad630d808483c5963136b96,,,with this folder
+in this folder,finders/au03_choose.py,4604,6dc976f2f3f9d03bda26e5b0f08ee0c1f0fdc41daed228b5d091ba067d967518,,,with this folder
+in this folder,finders/au13_split.py,7767,0a12d922ad408b3776aefe0c418528df1962fea917287d55b900e7dd6f3b2a63,,,with this folder
+in this folder,finders/au14_null.py,6884,9c9a5e5032310bdc18ef91bd62460a0d563d6e6b8b1c07e64c4d12da111977a5,,,with this folder
+in this folder,finders/au17_generic.py,3191,c65ecde8818ba9dac7e4689b30382cc20f1d1991785ab805707b0b603ea5dc3a,,,with this folder
+in this folder,finders/au19_split.py,4544,cc02f5ed18d54c6b513ca3339f85704e9fcaa76af8ccc4dc939f9550259ae009,,,with this folder
+in this folder,finders/ba_blocks.py,28266,5b45d7e1f0021bc60250a7c889fe2a01e4cb99b0c3f8554ab2cbebd7c6934d35,,,with this folder
+in this folder,finders/ba_compare.py,1972,6e4566b2890e5688dfd9f2687eb45380de4cb6b088a86ad95009b61b0a42becd,,,with this folder
+in this folder,finders/ba_judge.py,5038,41f80a0e433dc1485f8ebc7061bdc7371c17a1ff1471617afaf8a4951b35a7f4,,,with this folder
+in this folder,finders/cr06_split.py,4514,520a2e41c1bbe70df13dc16579f945a090057de9618dd47df2748643a7d553e7,,,with this folder
+in this folder,finders/cr12_g9pairs.py,3149,f6835b1990de1026c4eaf67f6680a5d10fb28c2e550ad59082b72842ff5b69dc,,,with this folder
+in this folder,finders/cr18_sel.py,3743,a4717abbf8085c68096f4e3ed035af37bc46ca280c5b43ba3bc335364dca5575,,,with this folder
+in this folder,finders/cr23_g9fit.py,2548,785304ea9d73db45833028815c42bff98662f81475b5278ff4b4e6d4c9bf68f1,,,with this folder
+in this folder,finders/cr76_judge.py,5970,16d71ab5d7808103ddc02f6949c16857cd2968b8da206b715b918712512839fe,,,with this folder
+in this folder,finders/cr80_half.py,3287,715357bac84ab038b8f641de04f1444c1f375b77875f0f534dfd0c732ef0853d,,,with this folder
+in this folder,finders/eng_floor30.py,2072,00290c4728f2622dbc7a6d4433e2d093a0d12d1b6314c14c5c9c73880ed7eabd,,,with this folder
+in this folder,finders/eng_g2size.py,2571,4cd238dc99d68d04ea6542ab0efd54dc0694a21c2a4015ae5ef778a8c9cfd4b8,,,with this folder
+in this folder,finders/eng_g2split.py,3103,2b3548c106800cebaea3ac7947bae9edceb0a796ecf8a7dc7b560ebdcad13a75,,,with this folder
+in this folder,finders/lead_g2hidden.py,6149,ca5616c7d306e8ea3835caaf738b7d517b18b88dd3c9390c4482bbed53d3d005,,,with this folder
+in this folder,finders/lead_g2power.py,4527,ebbff84d97fe521be065f561889afadb9d3e057185c4a135dc8ae828d4c47d24,,,with this folder
+in this folder,finders/lead_g2scan.py,4769,b13063936f75d6f583647f93b6d2b209e02c3f10715e0bb008bcc473d1d3432a,,,with this folder
+in this folder,finders/lead_g2size.py,2897,5600f618672b5abe02f4533cd091767b5d3ee174d783c98d3264f7408b33c652,,,with this folder
+in this folder,finders/lead_rescan.py,3240,8edbceffd9a1439aa9138ade8baf4a19875b59659bcf7dfdc27570225c0ea77d,,,with this folder
+in this folder,finders/lead_rescan_feat.py,4374,3485e793b9b0da7cfc8483455fb40d0b305875489ffa1d1550fe70170cc9739a,,,with this folder
+in this folder,finders/lead_rescan_judge.py,6304,a933533ab5f9b95d281ff34ea6a823f842846f0434fd4702888e2b488aa8636e,,,with this folder
+in this folder,finders/lead_rescan_src.py,577,7136e99abbf1b3fb9747fedf5468204f2143006938c94009e9f1b3f9f2773708,,,with this folder
+in this folder,finders/lead_t22split.py,4117,34f706b7e73723f4b59ca217822361af47b4ac96e2cb0a0932568c21c01d537e,,,with this folder
+in this folder,kernels/gen2_kernel/make.py,13881,d34b574f2cae5bc9c82f795091080d6396f39d0c9cf0a5105e6b19d5db5a2993,,,with this folder
+in this folder,kernels/rebuild_kernel/make.py,3757,4f485243dbdd142f5f54501b89db1319a75557b35d7e871a842415013b8641d9,,,with this folder
+in this folder,kernels/rebuild_kernel/make_end.py,9821,8229872853d7dfb990f4df28c9620ad66c484accfc43d620150cac06d994dfce,,,with this folder
+in this folder,requirements/cpu.txt,436,3f87f4f90e17d075cea42288e2f035a94b1299df5b2a6f0984cd818edf5283d4,,,with this folder
+in this folder,requirements/gpu_laptop_neural.txt,1818,6e8a87d8573d64bd006085a82aeabcd7c34a4ecabaaea6a3d88b41cfd57be850,,,with this folder
+in this folder,requirements/gpu_laptop_tabicl.txt,2090,fd6e20233e46f5192601ab4b929205a19bf14c351ce8acb4e634b516ede96f5b,,,with this folder
+in this folder,requirements/kaggle_gpu.txt,630,9e6839647896e8c9bf2108d618febdeb0c5a33a598bdf8a78425bc6d3fe12ab2,,,with this folder
+in this folder,run/make_notebooks.sh,3136,812434d053d054a815a41ab8bab0d3efdd361c38cfd6fcdbbc3045058ad8779c,,,with this folder
+in this folder,run/notebooks.sh,2737,8510b94756d5d0771e7fec950d891c6aed1203ea1c7222442a8b234d55de1b59,,,with this folder
+in this folder,src/b1_adv.py,6397,257f3412aad77b0e9252c95cb52ce8f3f4aa94d5762c7bae9dea1dfe8d19a48b,,,with this folder
+in this folder,src/b2.py,37030,2baec6aecc6dcdcd7b770f2347feab9ba78212ce11430cb272d2ee1e2fdad98c,,,with this folder
+in this folder,src/bag.py,1029,4d436823910e367349762802cd3225d4e4aa97044a3e5a7d3fa07a42816f63d7,,,with this folder
+in this folder,src/base_model.py,1152,298521e43a012665eaee7aa403da20e5cd16d411558d6577472916ceb2c7903a,,,with this folder
+in this folder,src/build_final.py,14218,97ba5bb80182baa99eedacce8fe0a0fa61cec1a18cd27ecd4a0b2a9a9094b7c6,,,with this folder
+in this folder,src/common.py,7548,dfaef56baf07891ff84150f00730e333565cac3ebaba9d18346931c0fc7db4d2,,,with this folder
+in this folder,src/cross_name.py,5994,27ccc1516b54bf752a25a9b0add991222c3b0cf5dbce5134e0a9dec26f00b0cf,,,with this folder
+in this folder,src/dann_dump.py,958,a88cf07250f5b233d014ca85dd54c249dd64404bd3865c3af37ad4312e55d963,,,with this folder
+in this folder,src/feats.py,5036,c7ef866ef42e7d2be5a131b2b46c2a9042bf3d32843253d35cef7b1acf6c768c,,,with this folder
+in this folder,src/feats_cond.py,4437,7a2908f7c09ab1538d69ba0bcb9b41180d874bb20e2165a5bcc2310f6fbec944,,,with this folder
+in this folder,src/feats_fp.py,7422,7423f822bcc8d270c67eeb82593502fb59e56c10b280e5020ec6cf20730c4fa6,,,with this folder
+in this folder,src/feats_gen.py,2216,84f173a915bb68645a07524e652ed43bc815d54232abdfb57d6ee4071d9590e6,,,with this folder
+in this folder,src/feats_gen2.py,2876,dabb2d18039cc8e07a8aabc6866997e691ab16f948e73e2b8eaa76797b4b174c,,,with this folder
+in this folder,src/feats_heap.py,6260,b8d99d0e9644bef177b1e395e4cbdbb6151d4fa3c8c9ea150577f8afa547e62c,,,with this folder
+in this folder,src/feats_icl.py,4593,b155b2c5945f12e4e06b4c18e9c8d405ee7536bf3f700aec59d13958459487cb,,,with this folder
+in this folder,src/feats_lat.py,3306,7bae95126d0491fd5304c864d6f388bdb7500aafd33d0f4ec48fbe11a67ee0f3,,,with this folder
+in this folder,src/feats_more.py,4293,c8da0c8841d1e85f9bb75fa413ed1be2bd70c163839d163591990513fbf8ed3a,,,with this folder
+in this folder,src/feats_rel.py,6826,87942c2fd19705a9e381829ca233f657c841897a8b995964c58b58b32ec22c75,,,with this folder
+in this folder,src/feats_rep2.py,6100,db4e71cd0788cc11d32f6d2069f81dcd25923cf50e5820bea020492a7a8a65ac,,,with this folder
+in this folder,src/feats_rnn.py,4266,12050e06b9fd10232c9c6ecc41d8d2fb935353669bc9d194bf60c77ae3ec6da4,,,with this folder
+in this folder,src/feats_sib.py,2909,9ea67db28e57dafc9ad458e32040fa20ec2dac67502f062bc0bb15a0a323a800,,,with this folder
+in this folder,src/feats_split.py,10934,b7dc30c0952e61bc10cc3012093d2c462e7f6abf549e9d126640296b19a3fbcb,,,with this folder
+in this folder,src/feats_ssl.py,7238,4c635796023cecdb12b360d582265372f49d82ffb21fc2baab5cb1ab3c60d1e9,,,with this folder
+in this folder,src/feats_tail.py,3461,e9e0e4453015fdb4aeb7a22042dc37e42b74253d3b0c61bec203574bc7558489,,,with this folder
+in this folder,src/feats_zoo.py,4784,7f8c268abe3ef97f59316422cfac9933493e0c43fd0105b5174e169ccf18ab60,,,with this folder
+in this folder,src/ft_icl.py,17367,d030bff42637a005b6d1f0e8a502753fe074a66c112de320feef5fe8f4a4e775,,,with this folder
+in this folder,src/gen2_dump.py,12050,4f79111ca1d02f7994668f7fce1762e973caed138830028cd9ca08ec8b76afd7,,,with this folder
+in this folder,src/gen2_post.py,7952,963cf0926ed6416081c6c4a1cd68db12df37b795fc4d1e0fc690eafa1a0783bb,,,with this folder
+in this folder,src/gen_nn.py,2835,fa60540b87252ace39ab5d4b5a587faf5ae8d6e425e306b292764c482edba0d1,,,with this folder
+in this folder,src/icl_dump.py,3444,d6235d8a5645a73785af2ce298a88f4ca5746f119946cf22ea9900ab8e1bb8ad,,,with this folder
+in this folder,src/icl_merge.py,1835,490ee887e8e7ad0719cfd96039e6502f26cdaeb93f7c768e95c0c53ab456d833,,,with this folder
+in this folder,src/icl_post.py,5944,3fce2ac517903cc95e1a65ef2ac63fb6f0f68cd1c81e7af477a3d0e8dcf4b4e5,,,with this folder
+in this folder,src/icl_run.py,7638,99043996abe998b9c7fd11e85d4f93c27418803735e1846489137f158291ea75,,,with this folder
+in this folder,src/icl_self.py,6912,bcb1d770422e4e64aeff314436a180a257b10fb68c4a3c396378aa9280c71ff1,,,with this folder
+in this folder,src/mix_cols.py,800,5ca5a0443dc74eac3150168838eeadece0d4ba962e07eaf08669a6ddf6cb5620,,,with this folder
+in this folder,src/pop_size.py,3355,4b2ae551715a610e69bb14e6cea31ec3ab2672433e83df003a7e3cbf7a798328,,,with this folder
+in this folder,src/repair.py,5672,b720107706b638d593d50f530e8503c975562f5a633f7059cc09abf5b93a8c98,,,with this folder
+in this folder,src/replicas.py,5474,5af1c0262769423d377fc15cb34382df5a28d8ee164e8ac1e503b2050839257a,,,with this folder
+in this folder,src/zoo.py,29452,574999c02ee9f97dbce1d95092234dfa9342ab228e30345f6a4f2ae6ca82331d,,,with this folder
+in this folder,src/zoo_nn.py,21732,9a7504fc3462bb4aa2f772050851ff0c172b7d4bd2735e361adbb460686ab459,,,with this folder
+in this folder,weights_as_run/ft_run.py,436790,4fafeeb4f7d8701b810c510c9280ed8a8d83c942fb7783530cd5747a22175840,,,with this folder
+in this folder,weights_as_run/nn_run.py,373413,a272c2990171042a95f997254d96e79abf755305383adc0fbfdd5438f03ee59e,,,with this folder
+weights,ft_g0.ckpt,110312855,2b6e0a3a52b6c2ec8d84a8777702dea039914449bd0642eb77f41b2a60959400,"weights_as_run/ft_run.py, 2026-12-23",rbv rbw sdv sdw,"TO FILL: public Kaggle dataset with these two files and nothing else, or a public notebook"
+weights,ft_g1.ckpt,110312855,39848bb1a3fb5790dd630fdde156e4f92ceae62dccbd3f01d299214ed396c6c5,"weights_as_run/ft_run.py, 2026-12-23",rbv rbw sdv sdw,"TO FILL: public Kaggle dataset with these two files and nothing else, or a public notebook"
+"base model, not ours",tabicl-classifier-v2-20260212.ckpt,110368038,bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0,the authors of TabICL,all GPU notebooks of the second to fifth stage,"Hugging Face jingang/TabICL, revision 4dcd344ece2c00be9e831fdd35bed57b5ad83e19"
+"base model, not ours",tabicl-regressor-v2-20260212.ckpt,114324594,0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a,the authors of TabICL,all GPU notebooks of the second to fifth stage,"Hugging Face jingang/TabICL, revision 4dcd344ece2c00be9e831fdd35bed57b5ad83e19"
+training input,nn/gen2_out.zip,172766401,4b2428c114888351fd803801183ea40bbd5f6f0db67862d3dd71fae18bace824,"weights_as_run/nn_run.py, 2026-12-22",training of new weights (notebook ft); exact rebuild of c16 and input of c17 (152 files gen_nn_test_*),TO FILL: where the large files are offered (not in the dataset of the weights)
+stored part,dal-rebuild-cpu/cache_cpu.zip,856865116,775b70da58fce21a1a66da0769ff5dfaffe03f1596bb1da90bcd3867ad95b678,"our own runs, 2026-12-22 to 26","last step alone: exact c14 and c15r (README.md, section 5)","TO FILL: where the large files are offered (not in the dataset of the weights); holds the rows of T36 as numbers, the user decides how it is offered"
+stored part,dal-gen2-rbnn/gen2_out.zip,30472098,e31d698e531079a2cbdccf48b5742db20eb4a39424f1ae423bd6c361aa1dba15,"our own runs, 2026-12-22 to 26","last step alone: exact c14 and c15r (README.md, section 5)",TO FILL: where the large files are offered (not in the dataset of the weights)
+stored part,dal-gen2-rbself/gen2_out.zip,94313408,daee61155eb4f976c171911bf3b90c2e5dbea01181f59f41cc8cf4fc5c869689,"our own runs, 2026-12-22 to 26","last step alone: exact c14 and c15r (README.md, section 5)",TO FILL: where the large files are offered (not in the dataset of the weights)
+stored part,dal-gen2-rbicl/gen2_out.zip,393263,ed8a380a80848370219f880e94b74f1b7855a8d1f0dc9124432b0831035230e1,"our own runs, 2026-12-22 to 26","last step alone: exact c14 and c15r (README.md, section 5)",TO FILL: where the large files are offered (not in the dataset of the weights)
+stored part,dal-gen2-rbv/gen2_out.zip,61121780,3311c0f3be1d24f2a8e4f42b710616953d79d5a338619f3a4194920e51d2b4e4,"our own runs, 2026-12-22 to 26","last step alone: exact c14 and c15r (README.md, section 5)",TO FILL: where the large files are offered (not in the dataset of the weights)
+stored part,dal-gen2-rbn/gen2_out.zip,31663785,57bb491ce239710cfd2a6479cf19a4ae77335e9fc57fbbea82c5646c995e6527,"our own runs, 2026-12-22 to 26","last step alone: exact c14 and c15r (README.md, section 5)",TO FILL: where the large files are offered (not in the dataset of the weights)
+stored part,dal-gen2-rbw/gen2_out.zip,31615194,2c068dbc2bf443740eb3fde19c76bcd925240c754a390244dc4beca3646983a5,"our own runs, 2026-12-22 to 26","last step alone: exact c14 and c15r (README.md, section 5)",TO FILL: where the large files are offered (not in the dataset of the weights)
+notebook output,dal-rebuild-cpu/cache_cpu.zip,908981302,0a1a9a531754d13843649eb9fd09e189b3b7e7c9d86003e58da5990a9c38a3f5,"notebook cpu, 2026-12-23",end end8 rbicl,"TO FILL: output of the public notebook; holds rows of the competition tables as numbers, not for a public dataset"
+notebook output,dal-gen2-rbnn/gen2_out.zip,121824538,922734ec6543dad4883cd6ca63bbc5086fb7a6e18c1e36ffc911d7b36f44f865,"notebook rbnn, 2026-12-26",rbself rbv rbn rbw end end8,TO FILL: output of the public notebook
+notebook output,dal-gen2-sdnn/gen2_out.zip,121837588,e0347ad7abdd86c511763c6584ce186ddd46f4d85d3fb42a80fc05748ae9c4ab,"notebook sdnn, 2026-12-26",sdself sdv sdw,TO FILL: output of the public notebook
+notebook output,dal-gen2-rbself/gen2_out.zip,94313416,e0babcfe1983c5af4a4819e922d3405dc849afbd1368434ffee8bb307f1cd107,"notebook rbself, 2026-12-26",rbn rbw end end8,TO FILL: output of the public notebook
+notebook output,dal-gen2-sdself/gen2_out.zip,94309781,11433b6a154a6a0957c1017a0fc94b56d95d118d0ff99ffe51d11868f2122ced,"notebook sdself, 2026-12-26",sdw end8,TO FILL: output of the public notebook
+notebook output,dal-gen2-rbicl/gen2_out.zip,167128905,a30530cd95c192193529c952edc74f43339a49f79831d11ef7408e1881c93c54,"notebook rbicl, 2026-12-27",end end8,TO FILL: output of the public notebook
+notebook output,dal-gen2-rbv/gen2_out.zip,108268327,95ffe7cf654541fa76263902e3bac5a789cf4a59eed3855cfaa0aade789d14f1,"notebook rbv, 2026-12-26",end end8,TO FILL: output of the public notebook
+notebook output,dal-gen2-rbn/gen2_out.zip,31664890,2a880a7af26709791b283921ad1810fdd7964adf63d38e6ef8d58e065204aa61,"notebook rbn, 2026-12-26",end end8,TO FILL: output of the public notebook
+notebook output,dal-gen2-rbw/gen2_out.zip,31615306,5642afcc411036fbaf4c4548a3fde0436e02bc3799bb87c6829622ada049920c,"notebook rbw, 2026-12-26",end end8,TO FILL: output of the public notebook
+notebook output,dal-gen2-sdv/gen2_out.zip,108268420,de8297cfaf4a592fb4f74dec5475d138cb2d11ee7b1efc790000292f6a80958d,"notebook sdv, 2026-12-27",end8,TO FILL: output of the public notebook
+notebook output,dal-gen2-sdw/gen2_out.zip,31618044,c05a65618fd66735c47b143dbf04ac421014d21ab8d8bf8710badbaaa17c15a1,"notebook sdw, 2026-12-26",end8,TO FILL: output of the public notebook
+result,"c19 (uploaded file, public 0.958)",9316502,f8156ba84e0967abacd2449049c5ea076fa2c5caf79d0699fb1a5a571d97e0b0,extra_c19/ on c15 and the two signals in the rows below,,TO FILL: where the large files are offered (not in the dataset of the weights)
+stored part,c19 signal.parquet,7535097,c64108512f1fd9fcac6cbf9848d439e2293533176980307cf03dc65807b90193,"extra_c19/naming.py and join_naming.py, 38 tables, notebooks f0 to f4, 2026-12-28",exact rebuild of c19,TO FILL: where the large files are offered (not in the dataset of the weights)
+stored part,c19 detection_signal.zip,26945981,28a8808dc90d8d06c22c5ffda8285e8ab7b4a1185fd587176990c56b8e331523,"extra_c19/detection.py, 152 files, notebooks and laptop, 2026-12-27/28","exact rebuild of c19 (unpack, folder = sig= of add_detection.py)",TO FILL: where the large files are offered (not in the dataset of the weights)
+result,rb_c19.csv from the rebuild,9316502,47322c8872fc9ec647b486167083d0873a6c97f68bab26fd3e12d394215cadd4,"extra_c19/ on rebuilt parts only, 2026-12-28",,TO FILL: where the large files are offered (not in the dataset of the weights)
+result,"c17 (uploaded file, public 0.956)",9103148,fd009257b2a5d0a4989085e85408492bf3d761e08b30d3494a43fbfefb4af3aa,extra_c17/ on c15 and the signal in the row below,,TO FILL: where the large files are offered (not in the dataset of the weights)
+stored part,c17 signal.parquet,7533888,7d4543149d4233488888c54060143b7839bf71d8b8bb75c16cd686ea0fd9355b,"extra_c17/pool.py and join_pool.py, 14 tables on our laptop, 24 on Kaggle, 2026-12-27",exact c17,TO FILL: where the large files are offered (not in the dataset of the weights)
+result,rb_c17.csv from the rebuild,9103148,61cd6803930c033dc0536556f333a8b8686ba8cbfc811a7a7fd7f39bde6aa1fe,extra_c17/ on rb_c15.csv and the output of the notebook rbnn,,TO FILL: where the large files are offered (not in the dataset of the weights)
+result,"c16 (uploaded file, public 0.955)",9103148,987faf83cd486824b010b40fb1ac337c7f4bff14269199a77e5d123265b5e105,extra_c16/ on c15 and the files gen_nn_test_* of nn/gen2_out.zip (row above),,TO FILL: where the large files are offered (not in the dataset of the weights)
+result,rb_c16.csv from the rebuild,9103148,2fe33c5f2fe9f4cf27466d0753f0a56b21db19270958fa0a77d0f847b36c9f13,extra_c16/ on rb_c15.csv and the output of the notebook rbnn,,TO FILL: where the large files are offered (not in the dataset of the weights)
+result,"c14 (uploaded file, public 0.954)",7182962,61c4534d32be2c8b2eb0c2f46fc3ca5020e3fba9cc7dd673dc3f5b901ff484b0,our own runs; equal to rb_c14.csv from the stored parts,,TO FILL: where the large files are offered (not in the dataset of the weights)
+result,c15r,7182962,0759882b35979f2a1f0065ad7a0de272dd9b3ba776a817c58c2866b77f8cb917,our own runs; equal to rb_rep.csv from the stored parts,,TO FILL: where the large files are offered (not in the dataset of the weights)
+result,"c15 (uploaded file, public 0.955)",7182962,4b40a84ba2cb0bd40d529b24174be2a6401ebda725e66fa82ac4ad2a5a948396,"last two modules of the chain on our stored scores and the outputs of the notebooks sdv and sdw, 2026-12-27",,TO FILL: where the large files are offered (not in the dataset of the weights)
+result,rb_c14.csv from the rebuild,7182962,13f7dcd11dc33bbe55f2e2197932cbe0b999e596a2a2ce5ed453324eb4fca307,"notebook end8 (run as a copy that first timed a small piece), 2026-12-27; a second run of end8 and the notebook end wrote the same bytes",,TO FILL: output of the public notebook
+result,rb_c15.csv from the rebuild,7182962,88fab671f5c35996b385a67593a10c72219d25db0c91f9a559fd44f05c7a1b3b,"notebook end8 (run as a copy that first timed a small piece), 2026-12-27; a second run of end8 wrote the same bytes",,TO FILL: output of the public notebook
+result,rb_rep.csv (c15r) from the rebuild,7182962,8bcdde5c78da991a53db7c479fb3327690a39d0de8058e677968a63fc8cc4c46,"notebook end8 (run as a copy that first timed a small piece), 2026-12-27; a second run of end8 and the notebook end wrote the same bytes",,TO FILL: output of the public notebook

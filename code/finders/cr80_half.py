@@ -1,0 +1,16 @@
+"""critic R5: insurance. If a rival copy stands on HALF of the copy seeds, what do the true labeled rows lose when the copy in use is right, and gain when it is wrong (T38o)? The four stored reads of a table (two copy seeds x two sides) are averaged as the file does: all in use / half rival (mean of the two ways to choose the half) / all rival. AUC naming + detection of the 50 labeled rows against all test rows weighted by the mean posterior of the three mixes. Same four reads everywhere, so the averaging of readers itself is in all three.
+MARK before the run: insurance is worth a pick if over the labeled pairs (T38o left out) the mean loss of 'half' over all kinds is under .004 a pair AND half keeps at least .7 of the T38o gain; dead if the mean loss is over .010. cr80_half.py"""
+import os, sys, glob; W = 'D:/kaggle/tabulardatakaggle'; os.chdir(W); sys.path[:0] = [W + '/src', W + '/research_notes/lever_hunt2/scripts']; import numpy as np, pandas as pd, common as C; from lead_rescan_judge import em, wauc, lo, de, POP
+PP = np.r_[.5, np.full(9, .5 / 9)]; o = []; RD = ('00', '01', '10', '11')
+def pr(L): P = np.exp(L - L.max(1, keepdims=True)) * PP; return P / P.sum(1, keepdims=True)
+ll = lambda P: np.log(np.clip(P, 1e-7, 1) / PP) - np.log(np.clip(P[:, :1], 1e-7, 1) / PP[0])
+for f in sorted(glob.glob('cache/a211/rescan/ll_T*.npz')):
+    t = os.path.basename(f)[3:-4]; z = np.load(f); KN = z['kinds'].tolist(); tr = C.load(t[:3])[0]; lab = dict(zip(tr.row_id.astype(str), tr.label.astype(str))); y = np.array([lab.get(i, 'test') for i in z['tid'].astype(str)]); un = y == 'test'; GL = sorted(set(y) - {'test'}); n = len(y); w0 = float(np.clip(POP['share'][t[:3]], .4, .95)) if POP.posterior[t[:3]] >= .9 else .78
+    if not GL: continue
+    U = {r: pr(z['use|' + r][:n].astype(float)) for r in RD}; LU = ll(np.mean([U[r] for r in RD], 0)); pU = em(LU[un], w0, it=300)[2]
+    for k in KN:
+        V = {r: pr(z[f'{k}|{r}'][:n].astype(float)) for r in RD}; MX = {'half': [ll((U['00'] + U['11'] + V['01'] + V['10']) / 4), ll((U['01'] + U['10'] + V['00'] + V['11']) / 4)], 'all': [ll(np.mean([V[r] for r in RD], 0))]}; m = (pU + em(MX['half'][0][un], w0, it=300)[2] + em(MX['all'][0][un], w0, it=300)[2]) / 3
+        def sc(L, g): c = int(g[1]); T, X = L[un], L[y == g]; return wauc(lo(X, c), lo(T, c), m[:, 1:].sum(1) - m[:, c]), wauc(de(X), de(T), m[:, 0])
+        for g in GL: b = sc(LU, g); o.append(dict(t=t, kind=k, g=g, own=k[:2] == g, base=sum(b) / 2, **{c: np.mean([sum(sc(L, g)) for L in q]) - sum(b) for c, q in MX.items()}))
+D = pd.DataFrame(o); D.to_csv('cache/lever_hunt2/critic5/cr80.csv', index=False); E = D[D.t != 'T38o']
+print('control T38o'); print(D[(D.t == 'T38o') & D.own].round(3).to_string(index=False)); print(len(E), 'looks; labeled pairs of the generator that is swapped:'); X = E[E.own]; q = X.groupby('kind')[['half', 'all']].agg(['mean', 'min', 'max']); q['n'] = X.groupby('kind').size(); print(q.round(4).to_string()); print('mean over looks half %.4f all %.4f; by pair:' % (X.half.mean(), X['all'].mean())); print(X.groupby(['t', 'g'])[['base', 'half', 'all']].mean().sort_values('half').round(4).to_string()); Y = E[~E.own]; print('other labeled generators: half %.4f all %.4f, lowest %.4f' % (Y.half.mean(), Y['all'].mean(), Y.half.min()))

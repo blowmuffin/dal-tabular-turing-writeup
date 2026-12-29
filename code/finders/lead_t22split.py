@@ -1,0 +1,20 @@
+"""Lead, check of A211: is the T22 split f02 f03 f04 f05 only fitted to the 50 rows it is judged on? All 210 splits 4 + 6, score = composite log lift of the pairs inside a block (feats_split.edges, as cr06), labeled G2 rows only (no test row, no twin).
+1. ranking on all 50 rows, bootstrap over rows. 2. choose on a random half, read on the other half (400 times): lift per row of the chosen split over the splits in use in the test build, and of the repaired split. 3. the same for held-out REAL rows and labeled G4 rows (a split must not 'win' there by the same amount)."""
+import sys, itertools, pickle; R = 'D:/kaggle/tabulardatakaggle'; sys.path.insert(0, R + '/src'); import numpy as np, pandas as pd, common as C, feats_split as FS
+from collections import Counter
+t = 'T22'; tr, te, num, cat = C.load(t); cs = num + cat; d = len(cs); r = tr[tr.label == 'real'].reset_index(drop=True); lab = tr[tr.label == 'G2'].reset_index(drop=True)
+Z = pickle.load(open(R + '/cache/lever_hunt2/critic/split_final.pkl', 'rb'))[t]; E22 = pickle.load(open(R + '/cache/lever_hunt2/engineer/g2split_lab.pkl', 'rb'))[t]; assert Z['cs'] == cs
+E = FS.edges(r, lab[cs], num, cat, mi_min=.02, most=400); L = np.clip(E['LX'], -6, 6); I, J = E['i'], E['j']; S = [np.isin(np.arange(d), c).astype(int) for c in itertools.combinations(range(d), 4)]; Q = np.stack([(s[I] == s[J]) for s in S]).astype(float); V = L @ Q.T
+nm = lambda s: ' '.join(sorted(cs[k] for k in np.flatnonzero(s if s.sum() <= d / 2 else 1 - s))); rep = next(k for k, s in enumerate(S) if nm(s) == nm(np.asarray(Z['s']))); old = [np.asarray(o) for o in E22['old'] if o is not None]; VO = np.stack([L @ (o[I] == o[J]).astype(float) for o in old], 1)
+print('edges', len(I), 'labeled rows', len(lab), '| splits in use', [nm(o) for o in old]); T = V.sum(0); o = np.argsort(-T); print('best on all 50:'); [print('  %-18s %.1f' % (nm(S[k]), T[k])) for k in o[:6]]; print('  repaired is rank', int((T > T[rep]).sum()) + 1, 'with %.1f' % T[rep], '| in use', np.round(VO.sum(0), 1).tolist(), '| median of the 210 splits %.1f' % np.median(T))
+g = np.random.default_rng(0); n = len(lab); B = Counter(nm(S[V[g.integers(n, size=n)].sum(0).argmax()]) for _ in range(1000)); print('bootstrap winners', B.most_common(6))
+H = []; W = Counter()
+for _ in range(400): p = g.permutation(n); a, b = p[:n // 2], p[n // 2:]; k = V[a].sum(0).argmax(); W[nm(S[k])] += 1; H.append((V[b, k].mean() - VO[b].mean(), V[b, rep].mean() - VO[b].mean(), (V[b].sum(0) > V[b, k].sum()).sum() + 1))
+H = np.array(H); print('chosen on one half, read on the other: over the splits in use %+.3f nats a row (5-95 %%: %+.3f..%+.3f), above 0 in %.0f %%; rank there of 210 (median) %d; repaired split %+.3f' % (H[:, 0].mean(), *np.percentile(H[:, 0], [5, 95]), 100 * (H[:, 0] > 0).mean(), np.median(H[:, 2]), H[:, 1].mean())); print('half winners', W.most_common(5))
+c = Counter(x for k, m in W.items() for x in k.split() for _ in range(m)); print('columns in the small block, share of the halves', {k: round(v / 400, 2) for k, v in c.most_common()})
+G = {'G2': L, 'G4': np.clip(FS.edges(r, tr[tr.label == 'G4'][cs], num, cat, mi_min=.02, most=400)['LX'], -6, 6)}; h = np.random.default_rng(1).random(len(r)) < .8; G['real (held out)'] = np.clip(FS.edges(r[h].reset_index(drop=True), r[~h][cs].reset_index(drop=True), num, cat, mi_min=.02, most=400)['LX'], -6, 6)
+ind = pd.DataFrame({c: r[c].sample(frac=1, random_state=k).to_numpy() for k, c in enumerate(cs)}).astype({c: r[c].dtype for c in cs}).head(1500); G['columns shuffled'] = np.clip(FS.edges(r, ind, num, cat, mi_min=.02, most=400)['LX'], -6, 6)
+print('mean log lift of a pair (0 or below = no connection), standard error over rows'); se = lambda v: '%+.3f (%.3f)' % (v.mean(), v.std(ddof=1) / len(v) ** .5)
+for k, F in G.items():
+    if F.shape[1] != len(I): print(k, 'other edges, left out'); continue
+    print('  %-17s' % k, '| repaired split: inside', se(F[:, S[rep][I] == S[rep][J]].mean(1)), 'ACROSS', se(F[:, S[rep][I] != S[rep][J]].mean(1)), '|', ' | '.join('in use %d: across %s' % (a, se(F[:, x[I] != x[J]].mean(1))) for a, x in enumerate(old)))
