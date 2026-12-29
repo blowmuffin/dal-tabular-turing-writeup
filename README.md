@@ -13,7 +13,7 @@ Scores in this text are the values of the Kaggle API rounded to three decimals. 
 
 This is not a winning solution. It is a complete account of one that went from 0.608 to 0.960 in thirteen days, with one idea that added 0.06 in a day, a private score that stays within 0.007 of the public one, and an honest list of what failed and what we still cannot explain.
 
-**Contents:** [1 The task](#1-the-task) · [2 The data](#2-the-data) · [3 What the generators leave behind](#3-what-the-generators-leave-behind) · [4 The idea](#4-the-idea-copy-the-generators) · [5 The method](#5-the-method-step-by-step) · [6 Repaired copies](#6-repaired-copies) · [7 Validation](#7-validation) · [8 Results](#8-results) · [9 What did not work](#9-what-did-not-work) · [10 Where the remaining loss is](#10-where-the-remaining-loss-is) · [11 Lessons](#11-lessons) · [12 Limits and disclosures](#12-limits-and-disclosures) · [13 Models, compute, reproduction](#13-models-compute-reproduction)
+**Contents:** [1 The task](#1-the-task) · [2 The data](#2-the-data) · [3 What the generators leave behind](#3-what-the-generators-leave-behind) · [4 The idea](#4-the-idea-copy-the-generators) · [5 The method](#5-the-method-step-by-step) · [6 Repaired copies](#6-repaired-copies) · [7 Validation](#7-validation) · [8 Results](#8-results) · [9 What did not work](#9-what-did-not-work) · [10 Where the remaining loss is](#10-where-the-remaining-loss-is) · [11 Lessons](#11-lessons) · [12 Limits and disclosures](#12-limits-and-disclosures) · [13 Models, compute, reproduction](#13-models-compute-reproduction) · [14 Questions raised in the discussion](#14-questions-raised-in-the-discussion)
 
 ![All uploads](figures/fig01_scores.png)
 
@@ -373,6 +373,16 @@ We do not know what the leading teams did. Our last review judged that a stronge
 - **Size of the work**: 28 uploads in 13 days, 277 logged ideas, 57 written lessons, 11 blind reviews.
 - `scripts/make_figures.py` draws the figures from the competition files, the public leaderboard and numbers copied from our logs. The competition data are not in this repository.
 - **Code:** [`code/`](code/) holds the modules, notebook builders and finder scripts behind the files `c14` to `c19`, with its own `README.md` (how to run it) and `WRITEUP.md` (the longer, drier method text). Both are drafts of 12-27 with a few open places marked `TO FILL`. The two terms of `c20` are not in it. The two fine-tuned weight files (110 MB each) are not in this repository; their SHA-256 hashes stand in `code/LICENSE_NOTES.md`.
+
+## 14. Questions raised in the discussion
+
+**How do you know a copy is right, and not just better on the leaderboard?** No block or setting was chosen on the leaderboard. Three checks were used. Where a table had labeled rows of the generator, they were measured directly: in T22 the naming of the labeled G2 rows went from 0.90 to 0.99 with the right block. Where it had none, we built test files ourselves from held-out real rows and our own copies, with and without the generator, so the answer was known; a likelihood gain counted only if it beat those files, because right copies show gains just as large as wrong ones. Third, a second rule, written later and without labels, had to find the same block. This is not proof everywhere: T17 is not proven, and in T35 the G2 rows are there but their exact block is uncertain (section 6).
+
+**Would fewer, better-checked copies beat a much larger set?** In our numbers validity mattered far more than volume. Repairing the copies in eleven tables was worth about 0.006. Going from 36,000 to 432,000 rows per table was worth about 0.001. More rows from a wrong copy teach the wrong thing with more confidence, and nothing in the output shows it. The large sets paid off only after the copies were repaired.
+
+**Should a copy look real, or keep the generator's artifacts?** Keep the artifacts. The aim is a copy that makes the same mistakes as the generator, not one that looks like real data. Our G6 copy got better when 20 % of its rows were made as diverged samples on purpose, because the true G6 piles rows up at fixed limits; a cleaner diffusion model was a worse copy. (LimiX-2 is not a generator here. It was a second reader of the same copies, so its result says nothing about realism.)
+
+**What a higher-placed team did differently.** The 22nd-placed team (0.979 private) used the same core idea and compared notes in the discussion. Their description, which we have not tested: an adversarial random forest for G7 (a classifier could hardly tell their copies from the labeled rows, AUC about 0.57), short CTGAN runs for G8, uniform draws inside about 64 quantile bins for G9, exact relations that also cover ratios and means over a hidden whole-number count, and separate "real against one generator" models added to the ten-class one. We tried none of the first four. G7, G8 and G9 are exactly our three weakest generators in naming, so the copies of these three are the first place to look for our gap. They found the same G2 blocks as we did in T21, T23 and T36.
 
 ### Timeline
 
